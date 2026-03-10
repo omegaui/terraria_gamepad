@@ -1,3 +1,6 @@
+![Home](.github/images/home.jpg)
+![Gamepad](.github/images/gamepad.jpg)
+
 # Terraria Controller
 
 Use your phone as a wireless gamepad to play Terraria on your tablet.
