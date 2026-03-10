@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gamepad body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,44 L74,44 C80,44 84,48 84,54 L84,58 C84,64 80,68 74,68 L34,68 C28,68 24,64 24,58 L24,54 C24,48 28,44 34,44Z" />
+
+    <!-- Left grip -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M28,63 L22,72 C20,76 23,80 29,79 L35,77 L34,68 C30,68 28,66 28,63Z" />
+
+    <!-- Right grip -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M80,63 L86,72 C88,76 85,80 79,79 L73,77 L74,68 C78,68 80,66 80,63Z" />
+
+    <!-- D-pad: horizontal bar -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M33,54 L45,54 L45,58 L33,58Z" />
+    <!-- D-pad: vertical bar -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M37,50 L41,50 L41,62 L37,62Z" />
+
+    <!-- Right button: top (blue) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M67,52 m-3.5,0 a3.5,3.5 0 1,1 7,0 a3.5,3.5 0 1,1 -7,0" />
+    <!-- Right button: bottom (orange) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M67,60 m-3.5,0 a3.5,3.5 0 1,1 7,0 a3.5,3.5 0 1,1 -7,0" />
+
+    <!-- Pickaxe handle (diagonal) -->
+    <path
+        android:fillColor="#795548"
+        android:strokeColor="#795548"
+        android:strokeWidth="3"
+        android:pathData="M54,30 L54,44" />
+    <!-- Pickaxe head -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M46,30 L54,30 L54,34 L62,28 L54,24 L54,30 L46,34Z" />
+</vector>

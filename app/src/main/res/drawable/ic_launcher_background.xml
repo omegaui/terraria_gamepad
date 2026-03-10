@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark earth base -->
+    <path
+        android:fillColor="#2D1B0E"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Grass layer -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,0h108v26h-108z" />
+    <!-- Grass blades (jagged edge) -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M0,26 L9,31 L18,25 L27,32 L36,26 L45,30 L54,24 L63,31 L72,26 L81,32 L90,25 L99,30 L108,26 L108,26 L0,26Z" />
+    <!-- Dirt texture spots -->
+    <path
+        android:fillColor="#221408"
+        android:pathData="M25,55 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0" />
+    <path
+        android:fillColor="#221408"
+        android:pathData="M75,70 m-6,0 a6,6 0 1,1 12,0 a6,6 0 1,1 -12,0" />
+    <path
+        android:fillColor="#221408"
+        android:pathData="M50,90 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#221408"
+        android:pathData="M85,45 m-4,0 a4,4 0 1,1 8,0 a4,4 0 1,1 -8,0" />
+    <!-- Stone speckles -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M15,75 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M60,50 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M90,85 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+</vector>
