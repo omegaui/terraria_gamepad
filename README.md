@@ -81,8 +81,8 @@ Playing Terraria on a tablet with touch controls? Yeah, good luck placing tiles 
 
 ```bash
 # Clone the repository
-git clone https://github.com/omegaui/TerrariaController.git
-cd TerrariaController
+git clone https://github.com/omegaui/terraria_gamepad.git
+cd terraria_gamepad
 
 # Build debug APK
 ./gradlew assembleDebug
